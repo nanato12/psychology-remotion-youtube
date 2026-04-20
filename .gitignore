@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Remotion
+remotion/node_modules/
+remotion/dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+lib-cov
+coverage
+*.lcov
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional cache
+.npm
+.eslintcache
+.stylelintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.example
+
+# Build output
+.cache
+.parcel-cache
+out
+dist
+
+# Rendered videos
+remotion/out/
+
+# YouTube API credentials
+token.json
+client_secret*.json
+
+# External asset repos (symlink or clone)
+assets/
